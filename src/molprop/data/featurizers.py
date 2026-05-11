@@ -7,15 +7,13 @@ concentration-weighted aggregation for mixture/formulation inputs.
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import Optional
 
 import numpy as np
 from numpy.typing import NDArray
 from rdkit import Chem
-from rdkit.Chem import AllChem, Descriptors, rdMolDescriptors
-from scipy.spatial.distance import cdist
-
+from rdkit.Chem import AllChem, Descriptors
 
 # ---------------------------------------------------------------------------
 # Configuration

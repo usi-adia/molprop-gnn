@@ -14,18 +14,17 @@ explicit applicability domain checks.
 
 from __future__ import annotations
 
-import json
 import logging
 import pickle
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Optional
 
 import numpy as np
 from numpy.typing import NDArray
-from sklearn.metrics import mean_squared_error, r2_score
 from scipy.stats import pearsonr
-from xgboost import XGBRegressor, XGBClassifier
+from sklearn.metrics import mean_squared_error, r2_score
+from xgboost import XGBClassifier, XGBRegressor
 
 logger = logging.getLogger(__name__)
 
@@ -225,7 +224,7 @@ class MolPropertyPredictor:
         logger.info("Model saved to %s", filepath)
 
     @classmethod
-    def load(cls, filepath: str | Path) -> "MolPropertyPredictor":
+    def load(cls, filepath: str | Path) -> MolPropertyPredictor:
         """Load a fitted model from disk.
 
         Args:

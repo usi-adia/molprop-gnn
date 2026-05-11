@@ -1,7 +1,6 @@
 """Tests for molecular featurization pipeline."""
 
 import numpy as np
-import pytest
 
 from molprop.data.featurizers import (
     FeaturizerConfig,

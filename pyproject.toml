@@ -67,6 +67,12 @@ line-length = 100
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "N", "W", "UP"]
+ignore = [
+    "N803",   # Argument name should be lowercase — X is standard in ML
+    "N806",   # Variable in function should be lowercase — X_train, X_val are standard
+    "UP007",  # Use X | Y for union types — Optional[] is clearer for readability
+    "UP045",  # Use X | None — Optional[] is explicit and widely understood
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
