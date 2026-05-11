@@ -65,12 +65,15 @@ def smiles_to_mol(smiles: str) -> Optional[Chem.Mol]:
     Returns:
         RDKit Mol object, or None if parsing fails.
     """
+    if not smiles or not smiles.strip():
+        return None
     mol = Chem.MolFromSmiles(smiles)
-    if mol is not None:
-        try:
-            Chem.SanitizeMol(mol)
-        except Exception:
-            return None
+    if mol is None or mol.GetNumAtoms() == 0:
+        return None
+    try:
+        Chem.SanitizeMol(mol)
+    except Exception:
+        return None
     return mol
 
 
