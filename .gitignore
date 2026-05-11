@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (large files — keep in data/raw/ only)
+*.sdf
+*.smi
+*.xlsx
+*.xls
+data/processed/*.csv
+data/processed/*.pkl
+
+# Model checkpoints
+*.ckpt
+*.h5
+*.pt
+*.pth
+training_*/
+
+# Logs
+*.log
+wandb/
