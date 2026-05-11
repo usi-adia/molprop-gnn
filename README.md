@@ -2,7 +2,7 @@
 
 **Predicting molecular properties from SMILES strings using featurization pipelines and gradient-boosted trees, with applicability domain checks for reliable inference on novel compounds.**
 
-[![CI](https://github.com/YOUR_USERNAME/molprop-gnn/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USERNAME/molprop-gnn/actions)
+[![CI](https://github.com/usi-adia/molprop-gnn/actions/workflows/ci.yml/badge.svg)](https://github.com/usi-adia/molprop-gnn/actions)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
